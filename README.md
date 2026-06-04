@@ -4,7 +4,7 @@ A production-grade **multi-agent AI system** that automates end-to-end marketing
 
 ## 🎬 Demo
 
-https://github.com/user-attachments/assets/demo-video
+[![Demo Video](https://img.shields.io/badge/▶%20Watch%20Demo-FF0000?style=for-the-badge&logo=github)](https://github.com/divyajyoti9431/agentic-marketing-command-center/releases/download/v1.0.0/demo.mp4)
 
 > Full walkthrough: multi-agent routing, live RAG retrieval, and synthesized marketing outputs.
 
